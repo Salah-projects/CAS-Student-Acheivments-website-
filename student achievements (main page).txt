@@ -1,0 +1,10 @@
+student achievements (main page):
+-top achivers (school grades)
+-Community Service and Volunteering
+-Extracurreculum:
+ -Academic competitions
+ -Physical Education and Sports
+ -Arts and Culture
+ -clubs:
+  -MUN club
+  -innovation club (robotics)
